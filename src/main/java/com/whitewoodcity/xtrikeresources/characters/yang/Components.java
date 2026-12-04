@@ -19,6 +19,27 @@ public enum Components implements JVGComponent {
   RIGHT_THIGH       ("right_thigh.jvg",1),
   RIGHT_ARM         ("right_arm.jvg",1),
   RIGHT_HAND        ("right_hand.jvg",2),
+
+  //mug
+  GLASSES("glasses.jvg",1),
+  HAIR1("hair1.jvg",1),
+  HAIR2("hair2.jvg",1),
+  HAIR3("hair3.jvg",1),
+  HAIR4("hair4.jvg",1),
+  HAIR7("hair7.jvg",1),
+  HAIR5("hair5.jvg",1),
+  HAIR6("hair6.jvg",1),
+  HAIR8("hair8.jvg",1),
+  HAIR9("hair9.jvg",1),
+  HAIR10("hair10.jvg",1),
+  LEFT_EYE("left_eye.jvg",1),
+  RIGHT_EYE("right_eye.jvg",1),
+  NECK("neck.jvg",1),
+  FACE("face.jvg",1),
+  COLLAR("collar.jvg",1),
+  EAR("ear.jvg",1),
+  LEFT_SHOULDER_INSIGNIA("left_shoulder_insignia.jvg",1),
+  RIGHT_SHOULDER_INSIGNIA("right_shoulder_insignia.jvg",1),
   ;
 
   final String jvg;
