@@ -2,7 +2,6 @@ package com.whitewoodcity.xtrikeresources.characters.yang;
 
 import io.javafx.whitewoodcity.JVGComponent;
 import io.javafx.whitewoodcity.JsonFile;
-import io.javafx.whitewoodcity.JsonFileImpl;
 
 import java.util.List;
 
@@ -16,5 +15,5 @@ public class Yang {
   //public static final List<JVGComponent> MUG = List.of(RIGHT_SHOULDER_INSIGNIA,LEFT_SHOULDER_INSIGNIA,EAR,COLLAR,FACE,NECK,RIGHT_EYE,LEFT_EYE,HAIR10,HAIR9,HAIR8,HAIR6,HAIR5,HAIR7,HAIR4,HAIR3,HAIR2,HAIR1,GLASSES);
   public static final List<JsonFile> MUG_ANIMAtION = List.of(CALM);
 
-  public static final JsonFile MUG = new JsonFileImpl("mug.json");
+  public static final JsonFile MUG = JsonFileImpl.MUG;
 }
