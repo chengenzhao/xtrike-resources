@@ -6,15 +6,15 @@ public enum Animation implements JsonFile {
   CALM("calm.act"),
   IDLE("idle.act");
 
-  final String act;
+  final String filename;
 
-  Animation(String act) {
-    this.act = act;
+  Animation(String filename) {
+    this.filename = filename;
   }
 
   @Override
   public String getFileName() {
-    return act;
+    return filename;
   }
 
 }
