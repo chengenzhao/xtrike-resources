@@ -1,14 +1,20 @@
 package com.whitewoodcity.xtrikeresources.characters.aarod;
 
-import io.javafx.whitewoodcity.JVGComponent;
 import io.javafx.whitewoodcity.JsonFile;
 
-import java.util.List;
+public enum Aarod implements JsonFile{
+  SPRITE("sprite.json"),
+//  MUG("mug.json"),
+  ;
 
-import static com.whitewoodcity.xtrikeresources.characters.aarod.Animation.IDLE;
-import static com.whitewoodcity.xtrikeresources.characters.aarod.Components.*;
+  final String fileName;
 
-public class Aarod {
-  public static final List<JVGComponent> SPRITE = List.of(RIGHT_ARM, RIGHT_HAND, RIGHT_THIGH, RIGHT_CALF, RIGHT_FOOT, LEFT_THIGH, LEFT_CALF, LEFT_FOOT, LEFT_ARM, LEFT_HAND, RIGHT_SHOULDER, BODY, LEFT_SHOULDER, HEAD);
-  public static final List<JsonFile> SPRITE_ANIMATION = List.of(IDLE);
+  Aarod(String fileName) {
+    this.fileName = fileName;
+  }
+
+  @Override
+  public String getFileName() {
+    return fileName;
+  }
 }
