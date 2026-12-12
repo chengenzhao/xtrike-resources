@@ -12,6 +12,7 @@ public enum Clancy implements JsonFile{
   U_ALERT("ualert.act"),
   U_SHOOT("ushoot.act"),
   U_FIRE("ufire.act"),
+  L_IDLE("lidle.act"),
   L_WALK("lwalk.act"),//l stands for lower body actions
   L_RUN("lrun.act"),
   L_JUMP("ljump.act")
