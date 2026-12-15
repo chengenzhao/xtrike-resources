@@ -1,14 +1,21 @@
 package com.whitewoodcity.xtrikeresources.monsters.bones;
 
-import io.javafx.whitewoodcity.JVGComponent;
 import io.javafx.whitewoodcity.JsonFile;
 
-import java.util.List;
+public enum Bones implements JsonFile{
+  SPRITE("sprite.json"),
+  WALK("walk.act"),
+  ATTACK("attack.act")
+  ;
 
-import static com.whitewoodcity.xtrikeresources.monsters.bones.Animation.*;
-import static com.whitewoodcity.xtrikeresources.monsters.bones.Components.*;
+  final String fileName;
 
-public class Bones {
-  public static final List<JVGComponent> SPRITE = List.of(RIGHT_ARM, BLADE, RIGHT_THIGH, RIGHT_FOOT, LEFT_THIGH, BODY, LEFT_FOOT, LEFT_SHOULDER, LEFT_HAND, LEFT_ARM, HEAD);
-  public static final List<JsonFile> SPRITE_ANIMATION = List.of(IDLE, WALK, ATTACK);
+  Bones(String fileName) {
+    this.fileName = fileName;
+  }
+
+  @Override
+  public String getFileName() {
+    return fileName;
+  }
 }

@@ -1,14 +1,20 @@
 package com.whitewoodcity.xtrikeresources.monsters.orcus;
 
-import io.javafx.whitewoodcity.JVGComponent;
 import io.javafx.whitewoodcity.JsonFile;
 
-import java.util.List;
+public enum Orcus implements JsonFile{
+  SPRITE("sprite.json"),
+  WALK("walk.act"),
+  ATTACK("attack.act")
+  ;
+  final String fileName;
 
-import static com.whitewoodcity.xtrikeresources.monsters.orcus.Animation.*;
-import static com.whitewoodcity.xtrikeresources.monsters.orcus.Components.*;
+  Orcus(String fileName) {
+    this.fileName = fileName;
+  }
 
-public class Orcus {
-  public static final List<JVGComponent> SPRITE = List.of(RIGHT_THIGH, RIGHT_LEG, RIGHT_SHOE, RIGHT_HAND, RIGHT_ARM, BODY,LEFT_THIGH, LEFT_LEG, LEFT_SHOE,  LEFT_ARM, HEAD, POLE_AXE, LEFT_PALM,LEFT_HAND,RIGHT_PALM);
-  public static final List<JsonFile> SPRITE_ANIMATION = List.of(IDLE,WALK, ATTACK);
+  @Override
+  public String getFileName() {
+    return fileName;
+  }
 }
