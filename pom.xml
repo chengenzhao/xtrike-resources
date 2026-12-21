@@ -6,7 +6,7 @@
 
     <groupId>io.github.chengenzhao</groupId>
     <artifactId>xtrike-resources</artifactId>
-    <version>3.5.8</version>
+    <version>3.5.9</version>
     <name>xtrike-resources</name>
     <description>JVG resources.</description>
     <url>https://github.com/chengenzhao/xtrike-resources</url>
@@ -43,7 +43,7 @@
         <dependency>
             <groupId>io.github.chengenzhao</groupId>
             <artifactId>transitfx</artifactId>
-            <version>3.0</version>
+            <version>3.1</version>
         </dependency>
     </dependencies>
 
