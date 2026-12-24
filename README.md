@@ -8,14 +8,14 @@ If you are using Maven, add the following dependency to the dependencies section
 <dependency>
     <groupId>io.github.chengenzhao</groupId>
     <artifactId>xtrike-resources</artifactId>
-    <version>3.6.1</version>
+    <version>3.6.2</version>
 </dependency>
 ```
 
 ## Gradle
 ```groovy
 dependencies {
- compile 'io.github.chengenzhao:xtrike-resources:3.6.1'
+ compile 'io.github.chengenzhao:xtrike-resources:3.6.2'
 }
 ```
 
