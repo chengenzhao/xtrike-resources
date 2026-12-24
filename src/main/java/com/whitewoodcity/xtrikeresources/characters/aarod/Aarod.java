@@ -4,7 +4,7 @@ import io.javafx.whitewoodcity.JsonFile;
 
 public enum Aarod implements JsonFile{
   SPRITE("sprite.json"),
-//  MUG("mug.json"),
+  MUG("mug.json"),
   ;
 
   final String fileName;
